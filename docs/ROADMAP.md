@@ -38,3 +38,5 @@ Mach-effect, Podkletnov, and gravitomagnetic claims are in scope only when a pub
 - No paid compute.
 - No invented citations and no pirated papers.
 - No hardware or “breakthrough” claim from simulation alone.
+
+`docs/RESEARCH-10.md`, `docs/RESEARCH-11.md`, `docs/RESEARCH-12.md`, `docs/RESEARCH-03-slice2.md`, `docs/RESEARCH-14.md`, and `docs/RESEARCH-15.md` are literature registers (antimatter gravity, warp-drive energy conditions, equivalence-principle and shielding bounds, the journal EmDrive null / NTRS 2014 abstract, and two TU Dresden null-replication slices). They are on the review-only branch `review/ag10-15-r3` for an independent citation re-check. They are not proposed for `main` from this branch. No engine was installed or run for these units.
