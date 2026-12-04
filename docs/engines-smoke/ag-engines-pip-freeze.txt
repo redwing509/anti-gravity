@@ -1,0 +1,47 @@
+asttokens==3.0.2
+cached-property @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_cached_property_1787678456/work
+cloudpickle==3.1.3
+contourpy @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_contourpy_h9be0db6_1796289290/work
+cycler @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_cycler_1764466758/work
+executing==2.3.0
+flexcache==0.3
+flexparser==0.4
+fonttools @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_fonttools_h8b7ec3f_1796332067/work
+h5py @ file:///home/conda/feedstock_root/build_artifacts/h5py_1790854778616/work
+ipython==9.19.1
+ipython_pygments_lexers==1.2.0
+jedi==0.20.1
+joblib==1.6.0
+kiwisolver @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_kiwisolver_h9be0db6_1796311534/work
+llvmlite==0.50.0
+matplotlib==3.11.2
+matplotlib-inline==0.2.2
+meshpy==2026.1.1
+munkres==1.1.4
+numba==0.68.1
+numpy @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_numpy_he827f4e_1794816433/work/dist/numpy-2.5.5-cp312-cp312-linux_x86_64.whl#sha256=7c54d8ad1ea4be121b84a41477d7fe4d432572e06565c17ee8ad491171eb61a0
+packaging @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_packaging_hc364b38_1795582404/work
+parso==0.8.7
+pexpect==4.9.0
+pillow @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_pillow_h38079b3_1794884445/work
+Pint==0.26.2
+platformdirs==4.14.9
+prompt_toolkit==3.0.53
+psutil==7.2.2
+ptyprocess==0.7.0
+pure_eval==0.2.4
+Pygments==2.21.0
+pyparsing @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_pyparsing_1790063282/work
+python-dateutil @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_python-dateutil_h5ded981_1793535232/work
+scipy @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_scipy-split_1795136062/work/dist/scipy-1.18.1-cp312-cp312-linux_x86_64.whl#sha256=c28cccd2e024307ea3868ca8a9bdf82d648ea83f6b5e81ede43ef8cca26ac7ee
+setuptools==84.2.1
+shapely==2.2.0
+stack-data==0.6.3
+tdgl==0.10.0
+tqdm==4.70.1
+traitlets==5.16.1
+typing_extensions==4.16.0
+tzdata @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_python-tzdata_h5ded981_1793205938/work
+unicodedata2 @ file:///home/conda/feedstock_root/build_artifacts/unicodedata2_1796322681048/work
+wcwidth==0.9.6
+wheel==0.48.0
