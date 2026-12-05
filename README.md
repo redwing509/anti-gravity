@@ -21,6 +21,7 @@ A measured ion-wind force, a thermal artifact, or a frame-dragging effect predic
 
 - `RULES.md`: standing project rules (model-only work, free compute, review, and citation honesty).
 - `docs/ROADMAP.md`: planned research sequence.
+- `docs/ENGINES.md`: Phase 1 engine install record (Meep, Elmer FEM, pyTDGL).
 - `docs/RESEARCH-03.md`: first bite-size literature slice of published EmDrive / closed microwave-cavity tests (research docs only; not a model result).
 - Later write-ups will appear under `docs/` through pull requests.
 
@@ -30,7 +31,9 @@ Work is model-only and uses free compute only. No paid compute is provisioned au
 
 ## Contribute and review
 
-Ideas, corrections, references, models and code may be submitted as an issue or a pull request. Submission is not acceptance. After this scaffold, every change goes through a branch and a pull request that James reviews. Do not invent citations. Do not use Sci-Hub, Library Genesis, or similar sites. Installing any simulation engine needs a separate OK.
+Ideas, corrections, references, models and code may be submitted as an issue or a pull request. Submission is not acceptance. After this scaffold, every change goes through a branch and a pull request that James reviews. Do not invent citations. Do not use Sci-Hub, Library Genesis, or similar sites. The Phase 1 engines (Meep, Elmer FEM, and pyTDGL) were installed after James's OK; see `docs/ENGINES.md`. Installing any further simulation engine still needs a separate OK.
+
+Models writing code should also follow the adopted coding process in [RULES.md](RULES.md) and [docs/superpowers-adopted/](docs/superpowers-adopted/). The official review set, frozen pass rules, and James's merge approval still come first.
 
 ## License
 
